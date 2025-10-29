@@ -3,15 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Variaveis</title>
-
-    <script src="atividade 3.js"></script> 
-    
-    
+    <title>CALCULADORA</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body> 
-    
-   
-</body>
 
+<body>
+    <center>
+
+        <h1>Introdução ao DOM</h1>
+    
+        <img onclick ="claro()" src="https://cdn.pixabay.com/animation/2023/05/24/09/04/09-04-08-423__340.png" alt = "">
+        <img onclick ="escuro()" src="https://w7.pngwing.com/pngs/502/570/png-transparent-lunar-phase-moon-crescent-monochrome-computer-wallpaper-cartoon-thumbnail.png" alt = "">
+        <p onclick = "sair()"> Sair</p>
+        <h1>Calculadora</h1>
+         <label> Número 1</label>
+        <br>
+        <input type="number" placeholder="Digite um número" id="num1">
+        <br>
+        <label> Número 2</label>
+        <br>
+        <input type="number" placeholder="Digite outro número" id="num2">
+        <br>
+        <button onclick = "calcular()">Calcular</button>
+        <p id= "resultado" ><img class="aguardando" src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Loading_icon.gif" alt=""> </p>
+
+
+<script src="script.js"></script>
+
+</body>
 </html>

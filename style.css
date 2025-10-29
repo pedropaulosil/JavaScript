@@ -1,7 +1,19 @@
-*
-.head{
-    background-color: brown;
-    font-size: large;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+.on click img{
+    width: 10%;
+    height: 10%;
 }
- 
+.claro {
+    width: 50px;
+    height: 50px;
+}
+.escuro{
+    width: 50px;
+    height: 50px;
+}
+.aguardando{
+    width: 50px;
+    height: 50px;
+}
+body{
+    background-color:cadetblue;
+}
